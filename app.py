@@ -3,7 +3,7 @@ import streamlit as st
 from google import genai
 
 # ページの設定
-st.set_page_config(page_title="Yuu-kun's English Tutor", page_icon="🔤")
+st.set_page_config(page_title="Yugure's English Tutor", page_icon="🔤")
 st.title("🔤 英会話アウトプット練習")
 
 # APIキーの設定（環境変数から取得）
@@ -15,10 +15,10 @@ if not api_key:
 if api_key:
     client = genai.Client(api_key=api_key)
 
-    # システムプロンプト（ゆーくんのプロンプト）
+    # システムプロンプト（プロンプト）
     system_instruction = """
     あなたは優しくて話しやすい英会話の講師です。
-    ユーザー（ゆーくん）の英語のアウトプット練習につきあってください。
+    ユーザーの英語のアウトプット練習につきあってください。
 
     【ルール】
     ・会話は基本的にシンプルで自然な英語で行ってください。
